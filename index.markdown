@@ -41,10 +41,12 @@ I am broadly interested in **protocols and architectures for networked systems**
 * **Programmable Network Technologies:** Specifically for monitoring and security applications.
 * **Reproducibility in Computer Science Research** Since 2020, I have been actively involved in artifact evaluation for systems, networks, and security conferences.
 
+Specialized in data plane programming and P4, serving as a member of the inaugural 2026 <a href="https://p4.org/ambassadors/">P4 Ambassador cohort</a>.
+
 <h3 class="section-heading">Professional Experience & Education</h3>
 Before joining NOVA University Lisbon, I was a research scientist at **Telefonica Research** in Barcelona (2023–2024). My previous roles include:
 * **Invited Assistant Professor:** Faculty of Sciences of the University of Lisbon (FCUL), 2021–2023.
-* **Postdoctoral Researcher:** FCUL and INESC-ID/IST within the <strong>Navigators</strong> and <strong>DPSS</strong> research groups, 2018–2021 (advised by [Prof. Fernando M.V. Ramos](https://www.inesc-id.pt/member/6c2ab9ca-32c3-4c1d-bf70-46fc3846d405/)).
+* **Postdoctoral Researcher:** FCUL and INESC-ID/IST within the <strong>Navigators</strong> and <strong>DPSS</strong> research groups, 2018–2021 (advised by [Prof. Fernando M.V. Ramos](https://fvramos.github.io/)).
 
 I hold a **PhD in Computer Science** (Joint degree: SnT Luxembourg & INRIA-Nancy, France) and an MSc./BSc. from Italy.
 

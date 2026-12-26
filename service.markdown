@@ -9,7 +9,7 @@ permalink: /service/
 
   <p class="service-paragraph">
     <span class="service-category-name">[TPC Member]</span> 
-    ACM REP’26 & REP’25 & REP’23, EuroP4'26 & ’22, Student Workshop at CoNEXT’22, FFSPIN Workshop at SIGCOMM’22, EuroSys’20 (Shadow Program Committee).
+    CoNEXT'27, ACM REP'27 & REP’26 & REP’25 & REP’23, EuroP4'26 & ’22, Student Workshop at CoNEXT’22, FFSPIN Workshop at SIGCOMM’22, EuroSys’20 (Shadow Program Committee).
   </p>
 
   <p class="service-paragraph">
@@ -24,7 +24,7 @@ permalink: /service/
 
   <p class="service-paragraph">
     <span class="service-category-name">[Others]</span> 
-    D-NetComp workshop at IEEE-HPSR'25, IEEE-Netsoft&rsquo;19(external reviewer), CHIST-ERA Call 2018 (External Project Reviewer).
+    NDSS'27 Poster Evaluation Committee, D-NetComp workshop at IEEE-HPSR'25, IEEE-Netsoft&rsquo;19(external reviewer), CHIST-ERA Call 2018 (External Project Reviewer).
   </p>
 </div>
 

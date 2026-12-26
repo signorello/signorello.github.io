@@ -31,11 +31,11 @@ permalink: /publications/
   <h2 class="section-heading">Network Monitoring</h2>
   <ul class="pub-list">
     <li>
-      <span class="pub-title">Peregrine: ML-based Malicious Traffic Detection for Terabit Networks</span>
+      <span class="pub-title">Where to Sample: Rethinking ML-Based Malicious Traffic Detection at Terabit Scale</span>
       <span class="pub-authors">Romeiras Amado, J., Pereira, F., Pissarra, D., <span style="text-decoration: underline;">Signorello, S.</span>, Correia, M., &amp; Ramos, F.</span>
       <div class="pub-meta-row">
         <span class="pub-venue">arXiv e-prints</span>
-        <span class="pub-year">2024</span>
+        <span class="pub-year">2026</span>
       </div>
     </li>
     <li>

@@ -1,12 +1,23 @@
 ---
 layout: talks
-title: Talks
-permalink: /talks/
+title: In Public
+permalink: /outreach/
 ---
-
+<div class="card">
+<p class="card-intro">Recent blog posts:</p>
+  <ul class="talk-list">
+    <li>
+      <a href="https://p4.org/genai-dataplane-programmability/"><span class="talk-title">From Four Years to Four Days? GenAI and Data Plane Programmability.</span></a>
+      <div class="talk-meta">
+        <span class="talk-location">Together with Anoud Alshnakat and Tomasz Osiński @ P4.org's blog</span>
+        <span class="talk-date">Nov 2026</span>
+      </div>
+    </li>
+  </ul>
+</div>
 
 <div class="card">
-<p class="card-intro">Follows a list of recent talks I gave:</p>
+<p class="card-intro">Recent talks:</p>
   <ul class="talk-list">
     <li>
       <span class="talk-title">Network Programs in the Fast Lane: Research Enabled by High-Throughput Programmable Switches</span>
